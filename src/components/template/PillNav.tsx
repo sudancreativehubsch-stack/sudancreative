@@ -88,7 +88,7 @@ function NavItem(props: {
           transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
         >
           <span style={{ display: "block", height: "1.2em" }}>{link.label}</span>
-          <span aria-hidden style={{ display: "block", height: "1.2em", color: "#fbc701" }}>
+          <span aria-hidden style={{ display: "block", height: "1.2em" }}>
             {link.label}
           </span>
         </motion.span>
