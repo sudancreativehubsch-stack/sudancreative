@@ -56,7 +56,7 @@ export default async function Home() {
 
             <FadeIn delay={0.2}>
               <h1 id="hero-title" className="t-hero hero__title" style={{ margin: "0 auto 1.25rem" }}>
-                Turning ideas
+                Turning idea
                 <br />
                 into{" "}
                 <span className="hero__impact-wrap">

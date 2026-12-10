@@ -11,7 +11,7 @@ export type SettingDef = {
 };
 
 export const SETTING_DEFS: SettingDef[] = [
-  { key: "hero_title", group: "Home page", label: "Headline", type: "text", value: "Turning ideas into impact." },
+  { key: "hero_title", group: "Home page", label: "Headline", type: "text", value: "Turning idea into impact." },
   { key: "hero_intro", group: "Home page", label: "Introduction", type: "textarea", value: "Sudan Creative Hub is an integrated marketing and creative production agency. Strategy, campaigns, film, branding and talent, handled by one team." },
   { key: "hero_cta_primary", group: "Home page", label: "Main button text", type: "text", value: "Start a project" },
   { key: "hero_cta_secondary", group: "Home page", label: "Second button text", type: "text", value: "See our work" },
